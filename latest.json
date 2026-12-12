@@ -1,7 +1,8 @@
 {
- "version": 3,
+ "version": 4,
  "file": "payload.bin",
- "sha256": "cbeffa180f095868c77cfe612f24baf3afeee3caddab07fddf83493bfe36cfa8",
- "size": 213784,
+ "lic_url": "",
+ "sha256": "17e9b06752c5b9ece13a220223bbad67ec9611fdc0b0c344d2db6751805d7247",
+ "size": 115094,
  "note": "KunGeTOOL 脚本，请勿外传"
 }
