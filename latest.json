@@ -1,8 +1,9 @@
 {
- "version": 6,
- "file": "payload.bin",
+ "version": 7,
+ "files": [
+  "payload.a",
+  "payload.b"
+ ],
  "lic_url": "",
- "sha256": "e9bfdfceb2f0af8b3a06a8591da1341c763644fd181628727cfaa3ff604ca3ca",
- "size": 115094,
- "note": "KunGeTOOL 脚本，请勿外传"
+ "note": "KunGeTOOL 分片载荷"
 }
