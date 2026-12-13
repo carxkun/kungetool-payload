@@ -1,9 +1,9 @@
 {
- "version": 10,
+ "version": 14,
  "files": [
   "p728a0ebd.a",
   "p728a0ebd.b"
  ],
  "lic_url": "",
- "note": "KunGeTOOL 分片载荷"
+ "note": "回滚版（强制降级）"
 }
